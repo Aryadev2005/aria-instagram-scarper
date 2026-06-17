@@ -1,4 +1,4 @@
-FROM python:3.14.3-bookworm
+FROM python:3.14.6-bookworm
 
 ARG _USER="instagrapi"
 ARG _UID="1001"
